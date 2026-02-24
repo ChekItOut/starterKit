@@ -50,7 +50,7 @@ export default function Home() {
     <>
       {/* Hero 섹션 */}
       <section className="space-y-8 py-16 md:py-24">
-        <div className="container max-w-screen-2xl">
+        <div className="container max-w-screen-2xl mx-auto">
           <div className="flex flex-col gap-4 mx-auto max-w-3xl">
             {/* 소제목 */}
             <div className="flex items-center gap-2 w-fit rounded-full border border-border bg-muted px-4 py-1">
@@ -91,7 +91,7 @@ export default function Home() {
 
       {/* Features 섹션 */}
       <section id="features" className="space-y-12 py-16 md:py-24 border-t">
-        <div className="container max-w-screen-2xl">
+        <div className="container max-w-screen-2xl mx-auto">
           {/* 섹션 제목 */}
           <div className="mb-12 mx-auto max-w-3xl text-center">
             <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">
@@ -122,7 +122,7 @@ export default function Home() {
 
       {/* CTA 섹션 */}
       <section className="space-y-8 py-16 md:py-24 border-t">
-        <div className="container max-w-screen-2xl">
+        <div className="container max-w-screen-2xl mx-auto">
           <div className="rounded-lg border border-border bg-card p-8 md:p-12 text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               지금 바로 시작하세요

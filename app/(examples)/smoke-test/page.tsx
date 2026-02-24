@@ -18,10 +18,10 @@ export const metadata: Metadata = {
 
 export default function SmokeTestPage() {
   return (
-    <div className="container max-w-screen-2xl space-y-12 py-12">
+    <div className="container max-w-screen-2xl mx-auto space-y-12 py-12">
       {/* 페이지 헤더 */}
-      <div className="space-y-4">
-        <div className="flex items-center gap-3">
+      <div className="space-y-4 mx-auto max-w-3xl text-center">
+        <div className="flex items-center gap-3 justify-center">
           <h1 className="text-4xl font-bold tracking-tight">
             StarterKit 스모크 테스트
           </h1>
@@ -30,7 +30,7 @@ export default function SmokeTestPage() {
           </Badge>
         </div>
 
-        <p className="text-lg text-muted-foreground max-w-2xl">
+        <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
           이 페이지에서 설치된 모든 UI 컴포넌트와 기능의 정상 동작을 10초 안에
           확인할 수 있습니다. 다크/라이트 모드, 반응형 디자인, 모든 인터랙션을
           테스트하세요.
