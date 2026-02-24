@@ -31,10 +31,10 @@ export function Header() {
             기능
           </Link>
           <Link
-            href="#"
+            href="/smoke-test"
             className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
           >
-            문서
+            검증
           </Link>
         </nav>
 

@@ -73,19 +73,15 @@ export default function Home() {
 
             {/* CTA 버튼 */}
             <div className="flex flex-col gap-3 sm:flex-row pt-4">
-              <Link href="#features">
+              <Link href="/smoke-test">
                 <Button size="lg" className="w-full sm:w-auto">
-                  기능 알아보기
+                  검증 페이지
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </Link>
-              <Link
-                href="https://nextjs.org/docs"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <Link href="#features">
                 <Button variant="outline" size="lg" className="w-full sm:w-auto">
-                  문서
+                  기능 알아보기
                 </Button>
               </Link>
             </div>
